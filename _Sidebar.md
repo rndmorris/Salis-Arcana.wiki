@@ -1,6 +1,6 @@
 ### [Home](Home.md)
-- [Bugfixes](wiki/bugfixes/index)
-- [[Commands]](wiki/commands/index)
-- [[Features]](wiki/features/index)
-- [[Integrations]](wiki/integrations/index)
-- [[Tweaks]](wiki/tweaks/index)
+- [[Bugfixes]]
+- [[Commands]]
+- [[Features]]
+- [[Integrations]]
+- [[Tweaks]]
