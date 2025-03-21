@@ -2,5 +2,5 @@
 - [[Bugfixes]]
 - [[Commands]]
 - [[Features]]
-- [[Integrations]]
+- [[Mod Integrations|Mod-Integrations]]
 - [[Tweaks]]
