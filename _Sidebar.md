@@ -1,5 +1,5 @@
 - [Home](Home.md)
-- [Bugfixes](bugfixes/index.md)
+- [Bugfixes](bugfixes/Index)
 - [Commands](commands/index.md)
 - [Features](features/index.md)
 - [Integrations](integrations/index.md)
