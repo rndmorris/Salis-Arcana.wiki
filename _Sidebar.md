@@ -1,2 +1,6 @@
-- Home
-- Bugfixes
+- [Home](Home.md)
+- [Bugfixes](bugfixes/index.md)
+- [Commands](commands/index.md)
+- [Features](features/index.md)
+- [Integrations](integrations/index.md)
+- [Tweaks](tweaks/index.md)
