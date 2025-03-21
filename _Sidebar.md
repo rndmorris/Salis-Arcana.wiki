@@ -1,4 +1,4 @@
-### [Home](Home.md)
+### [[Wiki Homepage|Home]]
 - [[Bugfixes]]
 - [[Commands]]
 - [[Features]]
